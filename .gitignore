@@ -1,0 +1,10 @@
+.env
+
+myenv/
+
+__pycache__/
+*.pyc
+
+judge_simulator.py
+
+dataset/
